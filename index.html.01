@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FO Serviço - Eu crio seu site | Santa Maria DF</title>
+<style>
+  *{box-sizing:border-box}
+  body{font-family:'Segoe UI',Arial,sans-serif;margin:0;background:#0f0f0f;color:#fff}
+  header{background:linear-gradient(135deg,#ffcc00,#ff9500);color:#000;padding:30px 20px;text-align:center}
+  header h1{margin:0;font-size:38px;letter-spacing:1px}
+  .selo{display:inline-block;background:#000;color:#ffcc00;padding:6px 14px;border-radius:20px;font-size:13px;font-weight:bold;margin-top:10px;animation:pulse 1.5s infinite}
+  @keyframes pulse{0%{transform:scale(1)}50%{transform:scale(1.07)}100%{transform:scale(1)}}
+  .banner{background:#25D366;color:#fff;text-align:center;padding:12px;font-weight:bold;font-size:16px}
+  .container{max-width:600px;margin:auto;padding:15px}
+  .card{background:#1e1e1e;padding:22px;border-radius:20px;margin-bottom:20px;box-shadow:0 8px 25px rgba(0,0,0,.5);border:1px solid #333}
+  .card h2{color:#ffcc00;margin-top:0;font-size:22px}
+  .destaque{background:linear-gradient(135deg,#ffcc00,#ffaa00);color:#000;padding:15px;border-radius:15px;text-align:center;font-weight:bold;font-size:18px;margin:12px 0}
+  .destaque small{display:block;font-size:13px;font-weight:normal;margin-top:4px}
+  input,select,textarea{width:100%;padding:14px;margin:8px 0;border-radius:12px;border:2px solid #333;font-size:16px;background:#fff}
+  input:focus,select:focus,textarea:focus{border-color:#ffcc00;outline:none}
+  button{background:linear-gradient(135deg,#ffcc00,#ff9500);color:#000;font-weight:bold;border:none;padding:16px;width:100%;border-radius:12px;font-size:19px;cursor:pointer;box-shadow:0 4px 15px rgba(255,204,0,.4)}
+  button:active{transform:scale(.98)}
+  .whats{display:block;background:#25D366;color:#fff;text-align:center;text-decoration:none;padding:18px;border-radius:14px;font-weight:bold;font-size:20px;margin-top:12px;box-shadow:0 5px 20px rgba(37,211,102,.5);animation:pulse 2s infinite}
+  .chat{background:#fff;color:#000;border-radius:15px;padding:15px;min-height:100px;margin-top:15px}
+  .msg{background:#ffcc00;padding:10px;border-radius:10px;margin:5px 0;display:inline-block;max-width:90%}
+  .msg-resp{background:#eee;padding:10px;border-radius:10px;margin:5px 0}
+  .footer{text-align:center;color:#aaa;font-size:13px;padding:20px}
+  .pedido{background:#fff;color:#000;padding:15px;border-radius:12px;margin:10px 0;border-left:5px solid #ffcc00}
+  .btn-apagar{background:#ff4444;color:#fff;padding:8px;margin-top:5px;font-size:14px;box-shadow:none}
+  .btn-admin{background:#333;color:#fff;padding:10px;font-size:14px;margin-top:20px;box-shadow:none}
+  .valores{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+  .valores button{width:auto;padding:11px 15px;font-size:15px;background:#2a2a2a;color:#fff;border:2px solid #ffcc00;box-shadow:none}
+  .beneficios{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:15px 0}
+  .beneficio{background:#2a2a2a;padding:12px;border-radius:12px;text-align:center;font-size:14px}
+  .beneficio b{font-size:22px;display:block}
+  .avaliacao{background:#fff;color:#000;padding:14px;border-radius:12px;margin:10px 0;font-size:14px}
+  .passos{background:#2a2a2a;padding:14px;border-radius:12px;line-height:1.8}
+  .urgencia{background:#ff2222;color:#fff;text-align:center;padding:10px;border-radius:10px;font-weight:bold;margin:10px 0;animation:pulse 1.2s infinite}
+  .pix-box{background:#fff;color:#000;padding:18px;border-radius:15px;text-align:center;border:3px dashed #00c853;margin:12px 0}
+  .pix-chave{background:#f0f0f0;padding:12px;border-radius:10px;font-size:18px;font-weight:bold;word-break:break-all;margin:10px 0}
+  .btn-copiar{background:#00c853;color:#fff;box-shadow:none}
+  .btn-comprovante{background:#25D366;color:#fff;box-shadow:none;margin-top:10px}
+</style>
+</head>
+<body>
+
+<header>
+  <h1> FO SERVIÇO </h1>
+  <p style="font-size:18px;margin:8px 0"><b>Eu crio seu site!</b> Rápido, bonito e baratinho.</p>
+  <p style="margin:0">📍 Santa Maria - DF | Francisco Oliveira</p>
+  <div class="selo"> +50 SITES CRIADOS </div>
+</header>
+
+<div class="banner">💬 ATENDIMENTO RÁPIDO NO WHATSAPP - RESPONDO NA HORA!</div>
+
+<div class="container">
+  <div class="urgencia"> PROMOÇÃO ESSA SEMANA - GARANTA SEU SITE COM DESCONTO! </div>
+
+  <div class="card">
+    <h2> Que tipo de site você quer?</h2>
+    <div class="beneficios">
+      <div class="beneficio"><b>🛒</b>Site de Loja<br><small>Venda muito mais</small></div>
+      <div class="beneficio"><b>💼</b>Portfólio<br><small>Mostre seu trabalho</small></div>
+      <div class="beneficio"><b>🔧</b>Serviços / Negócio<br><small>Atraia clientes</small></div>
+      <div class="beneficio"><b>📇</b>Cartão Digital<br><small>Profissional</small></div>
+    </div>
+    <div class="destaque">💰 VOCÊ ESCOLHE QUANTO PODE PAGAR!<small>Sem preço fixo - a partir de R$ 50 já faço seu site!</small></div>
+    <a class="whats" href="https://wa.me/5561991047844?text=Oi%20FO%20Servi%C3%A7o!%20Quero%20um%20site!%20Quanto%20custa%3F" target="_blank">💬 FALAR NO WHATSAPP AGORA</a>
+    <p style="text-align:center;font-size:13px;color:#aaa;margin:8px 0 0">📱 WhatsApp: (61) 99104-7844 - Respondo rapidinho!</p>
+  </div>
+
+  <div class="card">
+    <h2> O que os clientes falam:</h2>
+    <div class="avaliacao">⭐⭐⭐⭐⭐<br><b>"Ficou lindo meu site, e foi rapidinho!"</b><br>- Maria, dona de lanchonete</div>
+    <div class="avaliacao">⭐⭐⭐⭐⭐<br><b>"Preço justo e atendeu super bem no WhatsApp!"</b><br>- João, barbearia</div>
+  </div>
+
+  <div class="card">
+    <h2>📩 Peça seu site aqui mesmo!</h2>
+    <p style="color:#ffcc00;font-weight:bold;margin:0">👇 Preencha e receba seu site pronto!</p>
+    <label>Seu nome:</label>
+    <input id="nome" placeholder="Ex: Ana">
+    <label>Seu WhatsApp:</label>
+    <input id="zap" placeholder="Ex: (61) 99999-9999">
+    <label>Que tipo de site você quer?</label>
+    <select id="tipo">
+      <option>🛒 Site de Loja</option>
+      <option>💼 Site de Portfólio</option>
+      <option>🔧 Site de Serviços / Negócio</option>
+      <option>📇 Cartão de Visita Digital</option>
+      <option>✨ Outro tipo de site</option>
+    </select>
+    <label>💰 Quanto você pode pagar? Escolha ou digite:</label>
+    <div class="valores">
+      <button type="button" onclick="document.getElementById('valor').value='R$ 50'">R$ 50</button>
+      <button type="button" onclick="document.getElementById('valor').value='R$ 80'">R$ 80</button>
+      <button type="button" onclick="document.getElementById('valor').value='R$ 100'">R$ 100</button>
+      <button type="button" onclick="document.getElementById('valor').value='R$ 150'">R$ 150</button>
+      <button type="button" onclick="document.getElementById('valor').value='R$ 200'">R$ 200</button>
+      <button type="button" onclick="document.getElementById('valor').value='A combinar'">A combinar</button>
+    </div>
+    <input id="valor" placeholder="Digite o valor que você quer pagar. Ex: 70, R$ 80, 120...">
+    <label>Como você quer seu site?</label>
+    <textarea id="mensagem" rows="3" placeholder="Ex: Quero um site pra minha lanchonete, com cardápio e WhatsApp..."></textarea>
+    <button onclick="enviar()">🚀 PEDIR MEU SITE AGORA</button>
+    <div class="chat"><b>💬 Conversa:</b><div id="mensagens"></div></div>
+  </div>
+
+  <!-- PIX -->
+  <div class="card">
+    <h2>💚 Pagamento via PIX - Rápido e Fácil!</h2>
+    <p>Depois de combinar o valor, pague direto pelo PIX:</p>
+    <div class="pix-box">
+      <div style="font-size:40px">💚</div>
+      <b>CHAVE PIX</b><br>
+      <div class="pix-chave" id="chavePix">61991047844</div>
+      <p style="margin:5px 0;font-size:14px;color:#555">Nome: Francisco Oliveira<br>Tipo: Celular / Telefone</p>
+      <button class="btn-copiar" onclick="copiarPix()">📋 COPIAR CHAVE PIX</button>
+      <p style="font-size:13px;color:#555;margin-top:10px">1. Copia a chave<br>2. Paga no app do seu banco<br>3. Manda o comprovante no WhatsApp</p>
+      <a class="whats" href="https://wa.me/5561991047844?text=Oi%20FO%20Servi%C3%A7o!%20Paguei%20pelo%20PIX!%20Segue%20o%20comprovante:" target="_blank" style="animation:none;font-size:17px">📩 ENVIAR COMPROVANTE NO WHATSAPP</a>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2> Como funciona?</h2>
+    <div class="passos">
+      <b>1.</b> Você pede pelo site ou no WhatsApp 📩<br>
+      <b>2.</b> Você manda quanto pode pagar 💰<br>
+      <b>3.</b> Paga pelo PIX e manda o comprovante 💚<br>
+      <b>4.</b> Você recebe o link do seu site pronto! 🎉
+    </div>
+    <a class="whats" href="https://wa.me/5561991047844" target="_blank">💬 CHAMAR NO WHATSAPP</a>
+  </div>
+
+  <div class="card" id="adminCard" style="display:none">
+    <h2>🔐 Painel do Administrador</h2>
+    <p>Pedidos salvos neste aparelho:</p>
+    <div id="listaPedidos"></div>
+    <button onclick="limparPedidos()" class="btn-apagar">APAGAR TODOS OS PEDIDOS</button>
+    <button onclick="fecharAdmin()" style="background:#555;color:#fff;margin-top:10px">FECHAR PAINEL</button>
+  </div>
+
+  <button class="btn-admin" onclick="abrirAdmin()">🔐 Área do Administrador</button>
+</div>
+
+<div class="footer">© 2026 FO Serviço - Santa Maria DF | Francisco Oliveira<br>WhatsApp: (61) 99104-7844 | PIX: 61991047844<br>Feito com ❤️ em Santa Maria - DF</div>
+
+<script>
+function copiarPix(){
+  let chave = document.getElementById('chavePix').innerText;
+  navigator.clipboard.writeText(chave).then(()=>{
+    alert('Chave PIX copiada! Agora é só colar no app do seu banco: ' + chave);
+  });
+}
+function enviar(){
+  let nome = document.getElementById('nome').value || 'Sem nome';
+  let zap = document.getElementById('zap').value || 'Não informou';
+  let tipo = document.getElementById('tipo').value;
+  let valor = document.getElementById('valor').value || 'A combinar';
+  let msg = document.getElementById('mensagem').value || 'Quero um site.';
+  let data = new Date().toLocaleString('pt-BR');
+  let pedidos = JSON.parse(localStorage.getItem('pedidosFO') || '[]');
+  pedidos.push({nome: nome, zap: zap, tipo: tipo, valor: valor, msg: msg, data: data});
+  localStorage.setItem('pedidosFO', JSON.stringify(pedidos));
+  let area = document.getElementById('mensagens');
+  area.innerHTML += '<div><span class="msg"><b>'+nome+':</b> Quero um '+tipo+' - Valor: '+valor+' - '+msg+'</span></div>';
+  area.innerHTML += '<div class="msg-resp"><b>FO Serviço:</b> Valeu '+nome+'! Vi que você pode pagar '+valor+'. Te mandei pro WhatsApp agora pra gente fechar! 👍</div>';
+  document.getElementById('mensagem').value = '';
+  let texto = 'Oi FO Serviço! Meu nome é ' + nome + '. Meu WhatsApp é ' + zap + '. Quero um ' + tipo + '. Quanto posso pagar: ' + valor + '. Detalhes: ' + msg;
+  let link = 'https://wa.me/5561991047844?text=' + encodeURIComponent(texto);
+  window.open(link, '_blank');
+}
+function abrirAdmin(){
+  let senha = prompt('Digite a senha de administrador:');
+  if(senha === 'FO97'){
+    document.getElementById('adminCard').style.display = 'block';
+    mostrarPedidos();
+    document.getElementById('adminCard').scrollIntoView({behavior:'smooth'});
+  } else if(senha !== null){
+    alert('Senha errada!');
+  }
+}
+function fecharAdmin(){ document.getElementById('adminCard').style.display = 'none'; }
+function mostrarPedidos(){
+  let pedidos = JSON.parse(localStorage.getItem('pedidosFO') || '[]');
+  let lista = document.getElementById('listaPedidos');
+  if(pedidos.length === 0){ lista.innerHTML = '<p style="color:#000">Nenhum pedido ainda.</p>'; return; }
+  lista.innerHTML = '';
+  pedidos.forEach((p, i) => {
+    lista.innerHTML += '<div class="pedido"><b> 🗓️'+p.data+'</b><br><b>👤 Nome:</b> '+p.nome+'<br><b>📱 WhatsApp:</b> '+p.zap+'<br><b>🌐 Tipo:</b> '+p.tipo+'<br><b>💰 Valor que pode pagar:</b> '+(p.valor||'Não informou')+'<br><b>💬 Mensagem:</b> '+p.msg+'<br><a href="https://wa.me/55'+p.zap.replace(/\D/g,'')+'" target="_blank" style="display:inline-block;background:#25D366;color:#fff;padding:8px 12px;border-radius:8px;text-decoration:none;margin-top:8px;font-weight:bold">Chamar no WhatsApp</a> <button onclick="apagarUm('+i+')" class="btn-apagar" style="width:auto;padding:8px 12px">Apagar</button></div>';
+  });
+}
+function apagarUm(i){
+  let pedidos = JSON.parse(localStorage.getItem('pedidosFO') || '[]');
+  pedidos.splice(i,1);
+  localStorage.setItem('pedidosFO', JSON.stringify(pedidos));
+  mostrarPedidos();
+}
+function limparPedidos(){
+  if(confirm('Apagar TODOS os pedidos?')){ localStorage.removeItem('pedidosFO'); mostrarPedidos(); }
+}
+</script>
+</body>
+</html>
